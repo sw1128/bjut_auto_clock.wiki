@@ -18,6 +18,6 @@
 
 ![](https://zwhy-1310134253.cos.ap-beijing.myqcloud.com/wiki_3.jpg)
 
-6.在index.py中将clock函数中的clock_data = [...]删除，然后把刚才复制的粘贴过来，将表单中的所有`null`改成`None`，不然运行会报错，最后保存即可
+6.在index.py中将clock函数中的clock_data = [...]删除，然后把刚才复制的粘贴过来，将表单中的所有`null`改成`None`，最后保存即可
 
 ![](https://zwhy-1310134253.cos.ap-beijing.myqcloud.com/wiki_4.jpg)
